@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Bhargav Girase 👋
 
-<!--
-**bhargavpn07girase-beep/bhargavpn07girase-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Enthusiast | Software Engineering Student
 
-Here are some ideas to get you started:
+Building intelligent solutions through code, creativity and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 B.E. Information Technology Student
+
+🤖 Interested in Artificial Intelligence and Machine Learning.
+
+💻 Practising Data Structures and Algorithms using Java.
+
+🐍 Exploring Python and software development.
+
+🚀 Building practical projects and improving my engineering skills.
+
+### Currently Learning
+
+- Artificial Intelligence & Machine Learning
+- Java and Data Structures & Algorithms
+- Python Development
+- Database Management Systems
+- Software Engineering
+
+### Connect With Me
+
+- GitHub: [@bhargavpn07girase-beep](https://github.com/bhargavpn07girase-beep)
+
+---
+
+*Learning. Building. Improving. Repeating.*
