@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/AI Software Engineering Neon Banner.png"
+       alt="Bhargav Girase - AI and Software Engineering"
+       width="100%" />
+</p>
 # Hi, I'm Bhargav Girase 👋
 
 ### AI Enthusiast | Software Engineering Student
